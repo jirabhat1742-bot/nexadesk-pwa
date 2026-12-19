@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="NexaDesk" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png" />
+    <link rel="stylesheet" href="nexadesk-tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>NexaDesk</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="app-header">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">N</div>
+          <div>
+            <h1>NexaDesk</h1>
+            <p class="tagline">Your intelligent workspace companion</p>
+          </div>
+        </div>
+        <button id="installBtn" class="btn btn-primary" hidden>Install App</button>
+      </header>
+
+      <main class="app-main">
+        <section class="hero card">
+          <h2>Welcome to NexaDesk</h2>
+          <p>A modern Progressive Web App designed for productivity, offline access, and seamless installation on any device.</p>
+          <div class="hero-actions">
+            <button id="offlineStatus" class="btn btn-secondary">Checking status…</button>
+          </div>
+        </section>
+
+        <section class="features">
+          <article class="card feature">
+            <h3>Offline Ready</h3>
+            <p>Service worker caches critical assets so you can keep working without a connection.</p>
+          </article>
+          <article class="card feature">
+            <h3>Installable</h3>
+            <p>Add NexaDesk to your home screen on mobile or desktop for a native-like experience.</p>
+          </article>
+          <article class="card feature">
+            <h3>Fast & Lightweight</h3>
+            <p>Built with modern web standards for quick load times and smooth interactions.</p>
+          </article>
+        </section>
+
+        <section class="card status-panel">
+          <h3>App Status</h3>
+          <ul id="statusList" class="status-list">
+            <li>Service Worker: <span id="swStatus">—</span></li>
+            <li>Online: <span id="onlineStatus">—</span></li>
+            <li>Cache: <span id="cacheStatus">—</span></li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <p>NexaDesk PWA &copy; 2026</p>
+      </footer>
+    </div>
+    <script src="app.js" defer></script>
+  </body>
+</html>
